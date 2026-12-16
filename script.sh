@@ -9,7 +9,7 @@ echo "=========================================================="
 echo ""
 
 echo "[*] -- Användare med aktivt shell--"
-cat /etc/passwd | grep "sh$"
+grep "sh$" /etc/passwd | cut -d: -f1
 
 echo ""
 
