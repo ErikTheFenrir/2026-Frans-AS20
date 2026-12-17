@@ -25,3 +25,9 @@ Knäck med hashcat (10-siffrig mask):
 Visa knäckta lösenord:
 
     hashcat -m 0 my_passwords.txt --show
+
+Easy peasy lemon squeezy, all password hashes totally obliterated before my coffee even got cold. 
+ [pwned](pwned.png)
+
+Kind Regards 
+KingPetrus
